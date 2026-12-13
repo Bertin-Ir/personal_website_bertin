@@ -27,7 +27,7 @@ npm run preview   # astro preview
 src/
   layouts/BaseLayout.astro     # <html>, header/nav, ThemeToggle, page shell
   pages/
-    index.astro                # Home: LandingIntro (hero + NodeNetwork) + FeaturedWork + CTAs + StatsPanel
+    index.astro                # Home: LandingIntro (hero + DropoutNetwork flanks) + FeaturedWork + CTAs + StatsPanel
     projects/index.astro       # ProjectCarousel fed by data/projects.ts
     resume/index.astro         # ResumePanel fed by data/resume.ts
     services/index.astro       # ServicesPanel: service cards deep-linking to projects/roles
@@ -50,8 +50,8 @@ docs/CLOUDFLARE_522_CHECKLIST.md  # DNS/proxy runbook for the custom domain
 Only some `src/components/*.astro` files are actually imported by a page:
 
 - **Live:** `CognitiveLoader`, `ThemeToggle` (via `BaseLayout`); `LandingIntro`,
-  `FeaturedWork`, `StatsPanel` (via `pages/index.astro`), `NodeNetwork`
-  (canvas hero background, via `LandingIntro`); `ProjectCarousel`
+  `FeaturedWork`, `StatsPanel` (via `pages/index.astro`), `DropoutNetwork`
+  (hero flank graphics, via `LandingIntro`); `ProjectCarousel`
   (via `pages/projects`); `ResumePanel` (via `pages/resume`);
   `ServicesPanel` (via `pages/services`).
 - **Not currently wired into any page:** `SkillsSection.astro`,

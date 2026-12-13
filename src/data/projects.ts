@@ -72,7 +72,7 @@ export const projects: Project[] = [
     techStack: ['TypeScript', 'CSS', 'PostgreSQL', 'Groq API', 'Node.js'],
     layout: 'horizontal',
     private: true,
-    status: 'Live link coming soon',
+    liveUrl: 'https://ziiyara.com/',
     image: '/project-images/ziyara.webp',
     imageFit: 'contain',
   },
